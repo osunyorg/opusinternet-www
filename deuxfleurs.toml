@@ -38,7 +38,3 @@ to = "/blog/2026-09-17-comment-concevoir-une-architecture-de-contenu-web-efficac
 from = "/actualites/2026-11-05-universite-cms-osuny/index.html"
 to = "/blog/2026-11-05-universite-iut-comment-gerer-un-ecosysteme-multi-sites/"
 
-[[redirects]]
-from = "/actualites/internet/index.html"
-to = "/blog/internet/"
-
